@@ -1,0 +1,62 @@
+[
+ {
+  "_id": "p1",
+  "category": "bags",
+  "title": "Canvas tote",
+  "price": 499
+ },
+ {
+  "_id": "p2",
+  "category": "bags",
+  "title": "Travel backpack",
+  "price": 1899
+ },
+ {
+  "_id": "p3",
+  "category": "books",
+  "title": "Linux basics",
+  "price": 450
+ },
+ {
+  "_id": "p4",
+  "category": "books",
+  "title": "Cloud handbook",
+  "price": 650
+ },
+ {
+  "_id": "p5",
+  "category": "clothing",
+  "title": "Cotton T-shirt",
+  "price": 399
+ },
+ {
+  "_id": "p6",
+  "category": "clothing",
+  "title": "Denim jacket",
+  "price": 2199
+ },
+ {
+  "_id": "p7",
+  "category": "gadgets",
+  "title": "Wireless mouse",
+  "price": 799
+ },
+ {
+  "_id": "p8",
+  "category": "gadgets",
+  "title": "Bluetooth speaker",
+  "price": 1499
+ },
+ {
+  "_id": "p9",
+  "category": "grocery",
+  "title": "Basmati rice 5 kg",
+  "price": 620
+ },
+ {
+  "_id": "p10",
+  "category": "grocery",
+  "title": "Green tea",
+  "price": 240
+ }
+]

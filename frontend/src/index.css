@@ -1,0 +1,10 @@
+:root { color-scheme: light dark; font-family: Verdana, sans-serif; }
+body { margin: 0; }
+header, nav, .row { display: flex; gap: .75rem; align-items: center; flex-wrap: wrap; }
+header { justify-content: space-between; padding: 1rem; border-bottom: 4px solid #0b7a5b; }
+main { max-width: 60rem; margin: auto; padding: 1rem; }
+.row { margin-bottom: .75rem; }
+.grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(12rem, 1fr)); gap: 1rem; }
+article { border: 1px solid #8886; border-radius: 6px; padding: 1rem; margin-bottom: .5rem; }
+form { display: grid; gap: .75rem; max-width: 22rem; }
+input, select, button { font: inherit; padding: .5rem; }
